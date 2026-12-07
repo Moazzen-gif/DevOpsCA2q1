@@ -1,0 +1,537 @@
+    1  git clone git@github.com/Moazzen-gif/caprac-mock2-Moazzen
+    2  git branch -M main
+    3  echo 'echo "HELLO"' > hello.sh
+    4  echo 'echo "ONE"' > one.sh
+    5  echo 'echo "TWO"' > two.sh
+    6  git add .
+    7  git commit -m "initail commit"
+    8  git push origin main
+    9  git branch -c CR301
+   10  git status
+   11  nano
+   12  cat hello.sh
+   13  bash hello.sh
+   14  git add hello.sh
+   15  git commit -m "first"
+   16  git push -u origin CR301
+   17  git switch main
+   18  git branch main
+   19  git switch main
+   20  ls
+   21  git switch -c CR301
+   22  ls
+   23  clear
+   24  cd ..
+   25  clear
+   26  mkdir prac
+   27  cd prac
+   28  git init
+   29  git branch -M main
+   30  git remote add origin https://github.com/Moazzen-gif/caprac-mock2-yourname.git
+   31  nano
+   32  cat hello.sh
+   33  bash hello.sh
+   34  nano
+   35  nano hello.sh
+   36  git add .
+   37  git commit -m "initial commit"
+   38  git push -u origin main
+   39  git switch -c CR301
+   40  nano
+   41  cat hello.sh
+   42  bash hello.sh
+   43  git add hello.sh
+   44  git commit -m "first 301 commit"
+   45  git switch main
+   46  git switch -c CR302
+   47  nano
+   48  bash hello.sh
+   49  git add
+   50  git add hello.sh
+   51  git commit -m "first 302 commit"
+   52  git switch main
+   53  git switch CR301
+   54  git push -u origin CR301
+   55  git switch main
+   56  git switch CR302
+   57  git push -u origin CR302
+   58  git switch main
+   59  git tag v1
+   60  git push origin v1
+   61  git switch main
+   62  git pull
+   63  git merge CR302
+   64  cat hello.sh
+   65  nano hello.sh
+   66  cat hello.sh
+   67  git add hello.sh
+   68  git commit -m "Merge CR302 into main"
+   69  git push origin main
+   70  git merge CR302
+   71  git switch main
+   72  git switch -c LINE-X
+   73  nano hello.sh
+   74  git add hello.sh
+   75  git commit -m "Updated hello from LINE-X"
+   76  git push -u origin LINE-X
+   77  git switch main
+   78  git switch -c LINE-Y
+   79  nano hello.sh
+   80  git add hello.sh
+   81  git commit -m "Update hello from LINE-Y"
+   82  git push -u origin main
+   83  git push -u origin LINE-Y
+   84  git switch main
+   85  git pull origin main
+   86  cat hello.sh
+   87  ls
+   88  cat two.sh
+   89  nano two.sh
+   90  git add two.sh
+   91  git commit -m "updated two script; Fixes #7"
+   92  git push origin main
+   93  ls
+   94  clear
+   95  git iniy
+   96  clear
+   97  git init
+   98  git clone git@github.com:pearse1104/CA1-MONDAY.git
+   99  ls
+  100  bash runme.sh
+  101  mkdir ca
+  102  cd ca
+  103  git clone git@github.com:pearse1104/CA1-MONDAY.git
+  104  ls
+  105  cd ..
+  106  cd CA1-MONDAY
+  107  ls
+  108  bash runme.txt
+  109  cat runme.txt
+  110  bash runme.sh
+  111  nano runme.txt
+  112  bash runme.txt
+  113  ls
+  114  cat me.txt
+  115  git add me.txt
+  116  git commit -m "new me.txt file"
+  117  git push -u origin main
+  118  gh auth status
+  119  git add me.txt
+  120  git commit -m "new me.txt file"
+  121  git push -u origin main
+  122  gh auth login
+  123  gh auth status
+  124  ls
+  125  git add me.txt
+  126  git commit -m "new me.txt file"
+  127  git push -u origin main
+  128  OWNER=Moazzen-gif; REPO=CA1-MONDAY; COLLAB=COLLAB_Moazzen-gif
+  129  git push -u origin main
+  130  gh auth logout
+  131  gh auth login
+  132  git push -u origin main
+  133  git branch main
+  134  git init -b main
+  135  l
+  136  ls
+  137  cat me.txt
+  138  git push me.txt
+  139  git remote -v
+  140  git remote add origin git@github.com:pearse1104/CA1-MONDAY.git
+  141  git add me.txt
+  142  git commit -m "New file"
+  143  git push main
+  144  git push -u origin main
+  145  git remote add origin https://github.com/Moazzen-gif/devopsCA1.git
+  146  git branch -M main
+  147  git clone git@github.com:pearse1104/CA1-MONDAY.git
+  148  ls
+  149  git add me.txt runme.txt
+  150  git commit -m "initial work"
+  151  git push
+  152  git init -b main
+  153  cd ..
+  154  git clone git@github.com:pearse1104/CA1-MONDAY.git
+  155  ls
+  156  cd CA1-MONDAY
+  157  ls
+  158  rm CA1-MONDAY
+  159  git remote -v
+  160  mkdir week10
+  161  cd week10
+  162  cd
+  163  cd week10
+  164  ls
+  165  tar xvf doc.tar
+  166  ls
+  167  cd docker-bash
+  168  ls
+  169  docker build -t bash
+  170  docker build -t bash .
+  171  docker run -t bash
+  172  cd
+  173  ls
+  174  week10
+  175  cd week10
+  176  ls
+  177  cd docker-your-bash
+  178  ls
+  179  docker build -t bash .
+  180  docker run -t bash
+  181  ls
+  182  nano urhellow.sh
+  183  docker build -t bash
+  184  docker build -t bash .
+  185  docker run -t bash .
+  186  clear
+  187  ls
+  188  cat urhellow.sj
+  189  cat urhellow.sh
+  190  docker create -t bash .
+  191  docker build -t bash .
+  192  docker build -t ur-bash .
+  193  cd
+  194  cd week10
+  195  ls
+  196  cd docker-bash
+  197  ls
+  198  cat dockerfile
+  199  clear
+  200  cd ..
+  201  ls
+  202  cd docker-your-bash
+  203  ls
+  204  nano dockerfile
+  205  ls
+  206  docker build -t ur-bash .
+  207  docker run -t bash .
+  208  docker run -t bash
+  209  docker run -t urbash
+  210  docker run -t ur-bash
+  211  docker image
+  212  cd
+  213  cd week10
+  214  ls
+  215  cd docker-py2test
+  216  ls
+  217  docker build -t py-bash
+  218  cat dockerfile
+  219  clear
+  220  ls
+  221  cat main.py
+  222  docker build -t py-bash .
+  223  docker run -t py-bash
+  224  cd ..
+  225  ls
+  226  cd docker-py3test
+  227  ls
+  228  cd..
+  229  cd ..
+  230  cd docker-py2test
+  231  ls
+  232  cat dockerfile
+  233  cd ..
+  234  cd docker-py3test
+  235  ls
+  236  nano dockerfile
+  237  docker build -t py2-bash
+  238  docker build -t py2-bash .
+  239  docker run -t py2-bash
+  240  docker ps -a
+  241  docker images
+  242  cd ..
+  243  cd week10
+  244  sudo dnf install podman
+  245  dnf install podman
+  246  docker ps
+  247  git clone https://github.com/Moazzen-gif/lab11.git
+  248  cd lab11
+  249  pwd
+  250  ls -la
+  251  nano index.html
+  252  mkdir -p .github/workflows
+  253  nano .github/workflows/cicd.yml
+  254  git config --global user.name "Moazzen-gif"
+  255  git config --global user.email "X00210634@mytudublin.ie"
+  256  git add .
+  257  git commit -m "cicd v1"
+  258  git push origin main
+  259  nano index.html
+  260  git add index.html
+  261  git commit -m "cicd v2"
+  262  git push origin main
+  263  ssh-keygen -t ed25519 -C "Moazzen-gif"
+  264  ssh -T git@github.com
+  265  ssh-keygen -t ed25519 -C "Moazzen-gif" -f ~/.ssh/id_ed25519_moazzen
+  266  ssh -i ~/.ssh/id_ed25519_moazzen -o IdentitiesOnly=yes -T git@github.com
+  267  git remote set-url origin git@github.com:Moazzen-gif/lab11.git
+  268  git config core.sshCommand "ssh -i ~/.ssh/id_ed25519_moazzen -o IdentitiesOnly=yes"
+  269  git push origin main
+  270  git remote -v
+  271  nano index.html
+  272  git add index.html
+  273  git commit -m "cicd-v3"
+  274  git push origin main
+  275  nano .github/workflows/cicd.yml
+  276  nano .github/workflows/bash-ci.yml
+  277  git add .github/workflows/cicd.yml
+  278  git add .github/workflows/bash-ci.yml
+  279  git commit -m "add separate workflows"
+  280  git push origin main
+  281  nano hello.sh
+  282  git add hello.sh
+  283  git commit -m "bash file v1"
+  284  git push origin main
+  285  nano hello.sh
+  286  git add hello.sh
+  287  git commit -m "bash file v2"
+  288  git push origin main
+  289  nano index.html
+  290  git add index.html
+  291  git commit -m "change hello in index.html"
+  292  git push origin main
+  293  nano index.html
+  294  nano hello.sh
+  295  git add index.html hello.sh
+  296  git commit -m "edit both test"
+  297  git push origin main
+  298  clear
+  299  cd ~
+  300  gh auth status
+  301  gh auth login
+  302  gh auth login --hostname github.com --git-protocol ssh --web --skip-ssh-key
+  303  gh auth status
+  304  gh auth login --hostname github.com --git-protocol ssh --web --skip-ssh-key
+  305  gh auth status
+  306  BROWSER=echo gh auth login --hostname github.com --git-protocol ssh --web --skip-ssh-key
+  307  gh auth status
+  308  gh --version
+  309  gh auth login
+  310  gh auth status
+  311  clear
+  312  gh config set git_protocol ssh --host github.com
+  313  gh repo create Moazzen-gif/lab9 --public --description "Continuous Integration using GitHub Actions"
+  314  mkdir ~/lab9
+  315  cd ~/lab9
+  316  git init -b main
+  317  git remote add origin git@github.com:Moazzen-gif/lab9.git
+  318  git config core.sshCommand "ssh -i ~/.ssh/id_ed25519_moazzen -o IdentitiesOnly=yes"
+  319  gh label create EPIC --color "7057ff" --description "Main lab task"
+  320  gh issue create --title "do lab9" --body "Complete Lab 9 using GitHub Actions." --label EPIC
+  321  gh issue create --title "create validate-data script" --body "Create Bash validation script." --label enhancement --assignee @me
+  322  gh issue create --title "create yaml test script" --body "Create automated CI tests." --label enhancement --assignee @me
+  323  cd ~/lab9
+  324  nano validate-data.sh
+  325  bash validate-data.sh "pearse mccarthy" "0831122334"
+  326  bash validate-data.sh "pearse mccarthy" "08311223344"
+  327  bash validate-data.sh "pearse t mccarthy" "0831122334"
+  328  git add validate-data.sh
+  329  git commit -m "create validate-data script"
+  330  git push -u origin main
+  331  mkdir -p .github/workflows
+  332  nano .github/workflows/basictests.yml
+  333  git add .github/workflows/basictests.yml
+  334  git commit -m "create yaml test script"
+  335  git push origin main
+  336  gh issue close 2
+  337  gh issue close 3
+  338  gh issue create --title "create project view" --body "Create lab9 project with Label, Title and Assignee columns." --label enhancement --assignee @me
+  339  gh issue close 4
+  340  gh issue create --title "create test branch" --body "Change maximum name length to 20 and configure CI for both branches." --label enhancement --assignee @me
+  341  git checkout -b test
+  342  nano validate-data.sh
+  343  git add validate-data.sh
+  344  git commit -m "change max name length to 20"
+  345  git push -u origin test
+  346  git branch
+  347  nano .github/workflows/basictests.yml
+  348  git add .github/workflows/basictests.yml
+  349  git commit -m "enable CI on test branch"
+  350  git push origin test
+  351  history > history.txt
+  352  nano history.txt
+  353  git add history.txt
+  354  git commit -m "add lab9 command history"
+  355  git push origin test
+  356  git checkout main
+  357  git merge test
+  358  git push origin main
+  359  ls -la
+  360  git log --oneline --graph --all
+  361  gh issue close 5
+  362  gh issue close 1
+  363  gh issue list --state all
+  364  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210 couchbase:latest
+  365  docker ps
+  366  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  367  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  368  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  369  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  370  docker exec -i cb-lab cbc create hotel_dublin_02 --upsert -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  371  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  372  docker exec -it cb-lab cbc create --help
+  373  docker exec -i cb-lab cbc create hotel_dublin_02 --mode upsert -J -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  374  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  375  docker exec -i cb-lab cbc create promo_dublin_flash --mode insert -J -V '{"discount":"20%","valid_city":"Dublin"}' --expiry 60 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  376  docker exec -it cb-lab cbc cat promo_dublin_flash -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  377  sleep 60
+  378  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  379  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  380  ssh -T git@github.com
+  381  gh auth status
+  382  ls -al ~/.ssh
+  383  ssh -i ~/.ssh/id_ed25519_moazzen -o IdentitiesOnly=yes -T git@github.com
+  384  cat ~/.ssh/config
+  385  ssh -T git@github.com
+  386  nano ~/.ssh/config
+  387  ssh -T git@github.com
+  388  gh auth status
+  389  cd ~
+  390  ls
+  391  ssh -T git@github-moazzen
+  392  cd ~
+  393  gh repo create CA2-source --private --clone
+  394  cd CA2-source
+  395  echo 'echo "Hello DevOps"' > hello.sh
+  396  git add .
+  397  git commit -m "Initial sample file"
+  398  git branch -M main
+  399  git push -u origin main
+  400  cd ~
+  401  gh repo create CA2-answer --private --add-readme
+  402  git clone git@github-moazzen:Moazzen-gif/CA2-source
+  403  git clone git@github-moazzen:Moazzen-gif/CA2-source.git
+  404  cd ~
+  405  git clone git@github-moazzen:Moazzen-gif/CA2-answer.git
+  406  ls
+  407  git clone git@github-moazzen:Moazzen-gif/CA2-answer.git
+  408  cd ~
+  409  git clone git@github-moazzen:Moazzen-gif/CA2-source.git
+  410  clear
+  411  mkdir mockca-exam
+  412  cd mockca-exam
+  413  gh auth status
+  414  gh repo create mockca --public
+  415  git clone git@github.com:Moazzen-gif/mockca.git
+  416  nano greet.sh
+  417  bash greet.sh
+  418  ls
+  419  cat greet.sh
+  420  git add
+  421  git add greet.sh
+  422  git commit -m "v1"
+  423  git push origin main
+  424  git push main
+  425  git push -u origin main
+  426  git remote
+  427  git remote -v
+  428  ls
+  429  git init -b main
+  430  git add greet.sh
+  431  git commit -m "v1"
+  432  git push -u origin main
+  433  git push origin main
+  434  clear
+  435  rm -rf .git
+  436  mv greet.sh mockca/
+  437  cd mockca
+  438  echo 'echo Mock CA version 1' > greet.sh
+  439  bash greet.sh
+  440  git add greet.sh
+  441  git commit -m "v1"
+  442  git push -u origin main
+  443  nano greet.sh
+  444  git add greet.sh
+  445  git commit -m "v2"
+  446  git push -u origin main
+  447  git log --outline
+  448  git log --oneline
+  449  git tag -a v1 dfac -m "v1.0"
+  450  git tag v1.0 v1
+  451  git tag v1.0 b6d8
+  452  git tag v2.0 7f8f
+  453  git log
+  454  clear
+  455  git remote add origin https://github.com/Moazzen-gif/mockca.git
+  456  git push origin main
+  457  git fetch --tags
+  458  git push origin --tags
+  459  git fetch --tags
+  460  git log --oneline
+  461  git checkout -b hotfix v1.0
+  462  ls
+  463  nano greet.sh
+  464  bash greet.sh
+  465  git add greet.sh
+  466  git commit -m "updated commit"
+  467  git push origin main
+  468  git push main
+  469  git push -u origin hotfix
+  470  gh issue create --Moazzen-gif/mockca --title"Add goodbye line" \ --body "greet.sh should also print Goodbye" \--assignee @Moazzen-gif --lable enhancemet
+  471  gh issue create --title "Add goodbye line" --body "greet.sh should also print Goodbye" --assignee @me --label enhancement
+  472  git checkout main
+  473  git checkout CR201
+  474  git checkout -b CR201
+  475  ls
+  476  nano greet.sh
+  477  cat greet.sh
+  478  nano greet.sh
+  479  git add greet.sh
+  480  git commit -m "gh issue close"
+  481  git push -u origin CR201
+  482  cd ..
+  483  mkdir mockcicd
+  484  cd mockcicd
+  485  gh repo create mockcicd --public
+  486  nano check-login.sh
+  487  bash check-login.sh
+  488  bash check-login.sh 123
+  489  bash check-login.sh 1234
+  490  bash check-login.sh 12344
+  491  bash check-login.sh 12345
+  492  bash check-login.sh moaz 12345
+  493  gh auth status
+  494  gh repo create pushtest --public --clone
+  495  cd pushtest
+  496  echo hi > test.txt
+  497  git add .
+  498  git commit -m "test"
+  499  git branch -M main
+  500  git push -u origin main
+  501  mkdir devopsca2
+  502  cd devopsca2
+  503  git clone git@github.com:pearse1104/DevOpsCA2q1.git
+  504  ls
+  505  cd DevOpsCA2q1
+  506  ls
+  507  git clone git@github.com:Moazzen-gif/DevOpsCA2q1.git
+  508  ls
+  509  mv cicd.yml > DevOpsCA2q1
+  510  cd DevOpsCA2q1
+  511  ls
+  512  cd ..
+  513  ls
+  514  cp cicd.yml > DevOpsCA2q1
+  515  cp cicd.yml
+  516  cp --help
+  517  cp cicd.yml
+  518  cp cicd.yml -t DevOpsCA2q1
+  519  cd DevOpsCA2q1
+  520  ls
+  521  cd ..
+  522  cp index.html -t DevOpsCA2q1
+  523  cd DevOpsCA2q1
+  524  ls
+  525  git add .
+  526  git status
+  527  git commit -m "first commit"
+  528  git push -u origin main
+  529  ls
+  530  cat cicd.yml
+  531  bash cicd.yml
+  532  cat index.html
+  533  bash index.html
+  534  cat index.html
+  535  echo whoami > Me.txt
+  536  ls
+  537  history > History.txt
