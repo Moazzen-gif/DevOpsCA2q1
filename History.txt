@@ -535,3 +535,27 @@
   535  echo whoami > Me.txt
   536  ls
   537  history > History.txt
+  538  ls
+  539  nano index.html
+  540  nano cicd.yml
+  541  git add . 
+  542  git commit -m "second commit"
+  543  git push -u origin main
+  544  cd..
+  545  cd ..
+  546  ls
+  547  git clone git@github.com:pearse1104/DevOpsCA2q2.git
+  548  lcd DevOpsCA2q2
+  549  cd DevOpsCA2q2
+  550  ls
+  551  cd ..
+  552  cd DevOpsCA2q1
+  553  ls
+  554  DevOpsCA2q1
+  555  cd DevOpsCA2q1
+  556  ls
+  557  mkdir -p .github/workflows/cicd.yml
+  558  ls
+  559  nano cicd.yml
+  560  git add .
+  561  history > History.txt
